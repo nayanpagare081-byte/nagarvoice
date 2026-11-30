@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.vercel/
+.vercel-cli/
+.vercel-cli-cache/
+.env*
+!.env.example
+.suno-browser-*/
+.suno-visual-review/
